@@ -30,9 +30,6 @@
   "engines": {
     "node": ">=20.0.0"
   },
-  "files": [
-    "tsconfig.json"
-  ],
   "keywords": [
     "tsconfig",
     "typescript",
